@@ -55,7 +55,7 @@
     "beats": [
       {
         "narration": "O Atelier de Óculos deseja um Feliz Natal!",
-        "expression": "happy",
+        "expression": "excited",
         "emphasis_words": [
           "Feliz",
           "Natal"
@@ -63,7 +63,7 @@
       },
       {
         "narration": "Que você possa enxergar com clareza cada momento.",
-        "expression": "excited",
+        "expression": "happy",
         "emphasis_words": [
           "clareza",
           "momento"
@@ -71,7 +71,7 @@
       },
       {
         "narration": "Ao lado de quem a gente mais ama!...",
-        "expression": "happy",
+        "expression": "excited",
         "emphasis_words": [
           "quem",
           "ama"
