@@ -70,27 +70,11 @@
         ]
       },
       {
-        "narration": "Ao lado de quem a gente mais ama.",
+        "narration": "Ao lado de quem a gente mais ama!",
         "expression": "happy",
         "emphasis_words": [
           "quem",
           "ama"
-        ]
-      },
-      {
-        "narration": "Venha nos visitar no Centro de Nilópolis.",
-        "expression": "normal",
-        "emphasis_words": [
-          "Centro",
-          "Nilópolis"
-        ]
-      },
-      {
-        "narration": "Boas Festas! Fale conosco pelo WhatsApp hoje mesmo.",
-        "expression": "excited",
-        "emphasis_words": [
-          "Boas",
-          "Festas"
         ]
       }
     ],
