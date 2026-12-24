@@ -1,18 +1,21 @@
 {
   "date": "2026-12-24",
-  "updated_at": "2026-12-24T18:47:59.427234-03:00",
+  "updated_at": "2026-12-24T18:58:21.755184-03:00",
   "topic": "Presentes de última hora e cuidados com a visão nas festas de Natal em Nilópolis",
   "pillar": "Especial Natal",
   "holiday": "natal",
   "carousel": [],
   "stories": {},
   "reel": {
-    "video_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/50260e4ff5fdc4b1242be01114b72bc054f562ed/previews/2026-12-24/reel/reel.mp4",
-    "cover_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/5c09e6f46efa1c1c615e0717c957c7e41fda09c3/previews/2026-12-24/reel/cover.jpg",
+    "video_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/1631ba49601c0df61156545690fb589252ce66c3/previews/2026-12-24/reel/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/6073afd7a1ae80789af819565e63db6ca868992d/previews/2026-12-24/reel/cover.jpg",
     "duration_sec": 9.88,
     "codec_mode": "ffmpeg_h264",
     "tts_engine": "edge_tts:pt-BR-ThalitaMultilingualNeural"
   },
-  "published": {},
-  "content_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/be0854fce247da7bf0506a67f9737ddf01e86301/previews/2026-12-24/content.json"
+  "published": {
+    "reel_id": "17964886824017047",
+    "last_published_at": "2026-12-24T18:58:25.735241-03:00"
+  },
+  "content_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/3db197252fa01fb211f31fd36ba5a969a91aaa25/previews/2026-12-24/content.json"
 }
