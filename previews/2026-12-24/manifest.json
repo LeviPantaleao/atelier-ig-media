@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at": "2026-12-24T18:04:22.425790-03:00",
+  "updated_at": "2026-12-24T18:05:51.958462-03:00",
   "topic": "Presentes de última hora e cuidados com a visão nas festas de Natal em Nilópolis",
   "pillar": "Especial Natal",
   "holiday": "natal",
@@ -52,8 +52,10 @@
     "tts_engine": "edge_tts:pt-BR-ThalitaMultilingualNeural"
   },
   "published": {
-    "carousel_id": "17891227446502060",
-    "last_published_at": "2026-12-24T18:04:30.820964-03:00"
+    "story_ids": [
+      "18125097379757584"
+    ],
+    "last_published_at": "2026-12-24T18:05:54.334310-03:00"
   },
   "content_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/main/previews/2026-12-24/content.json"
 }
