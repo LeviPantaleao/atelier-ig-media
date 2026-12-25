@@ -117,7 +117,8 @@
         "accent_line": "Aproveite a ceia com quem você ama",
         "body": "Deixe sua mensagem no WhatsApp para conversarmos amanhã cedo.",
         "cta": "WHATSAPP • (21) 2693-1100",
-        "image_query": "calm evening warm christmas lights street nilopolis"
+        "image_query": "calm evening warm christmas lights street nilopolis",
+        "asset_name": "__SCENARIO__"
       }
     ]
   },
