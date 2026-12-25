@@ -108,7 +108,8 @@
         "accent_line": "Encontre o óculos perfeito",
         "body": "Passe no Centro de Nilópolis e garanta o visual ideal para as festas.",
         "cta": "FALE CONOSCO • (21) 2693-1100",
-        "image_query": "afternoon sunlight through store window eyewear"
+        "image_query": "afternoon sunlight through store window eyewear",
+        "asset_name": "__SCENARIO__"
       },
       {
         "slot": "evening",
