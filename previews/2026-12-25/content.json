@@ -1,0 +1,126 @@
+{
+  "pillar": "Especial Natal",
+  "topic": "Presentes de última hora e cuidados com a visão nas festas de Natal em Nilópolis",
+  "carousel": {
+    "slides": [
+      {
+        "headline": "Feliz Natal em Nilópolis",
+        "accent_line": "Enxergue cada momento especial",
+        "body": "Desejamos um dia cheio de luz e união para você e sua família.",
+        "takeaway": "Feliz Natal!",
+        "image_query": "warm christmas tree festive lighting cozy interior"
+      },
+      {
+        "headline": "Presentes de última hora",
+        "accent_line": "Ainda dá tempo de surpreender",
+        "body": "Escolha óculos solares com proteção UV certificada para quem você ama.",
+        "takeaway": "Presentes inesquecíveis",
+        "image_query": "stylish sunglasses gift box christmas ribbon"
+      },
+      {
+        "headline": "Curadoria de estilo",
+        "accent_line": "Armações que encantam",
+        "body": "Nossa equipe ajuda você a encontrar a armação perfeita que valoriza o rosto.",
+        "takeaway": "Consultoria especializada",
+        "image_query": "optical store interior festive decoration eyewear display"
+      },
+      {
+        "headline": "Proteção para os olhos",
+        "accent_line": "Sol com segurança",
+        "body": "Aproveite os passeios de fim de ano mantendo sua visão protegida e confortável.",
+        "takeaway": "Proteção UV garantida",
+        "image_query": "sunny day outdoor park smiling person sunglasses"
+      },
+      {
+        "headline": "Visão nítida na festa",
+        "accent_line": "Lentes de alta qualidade",
+        "body": "Veja todos os sorrisos e detalhes da ceia com máxima nitidez e conforto visual.",
+        "takeaway": "Conforto visual total",
+        "image_query": "family celebration dinner warm lighting smiling people"
+      },
+      {
+        "headline": "Visite o Atelier",
+        "accent_line": "Estamos no Centro",
+        "body": "Venha nos fazer uma visita na Rua Pedro Álvares Cabral, 141, Centro, Nilópolis - RJ.",
+        "takeaway": "Atendimento humanizado",
+        "image_query": "friendly optician welcoming customer store entrance"
+      }
+    ],
+    "caption": "O Atelier de Óculos deseja a todos os amigos e clientes de Nilópolis um Feliz Natal muito feliz! Que a sua visão esteja sempre focada nos melhores momentos ao lado de quem você ama. Se precisar daquele presente de última hora ou de uma consultoria especial, estamos te esperando no Centro de Nilópolis, RJ. Fale com a gente no WhatsApp (21) 2693-1100! 🎄✨ #AtelierDeOculos #Nilopolis #FelizNatal #OculosDeSol #Visao #CentroDeNilopolis"
+  },
+  "reel": {
+    "cover_headline": "Feliz Natal do Atelier",
+    "cover_accent": "Enxergue com amor",
+    "cover_expression": "happy",
+    "beats": [
+      {
+        "narration": "Feliz Natal da equipe do Atelier para você!",
+        "expression": "happy",
+        "emphasis_words": [
+          "Feliz Natal"
+        ]
+      },
+      {
+        "narration": "Que tal enxergar os melhores momentos com clareza?",
+        "expression": "excited",
+        "emphasis_words": [
+          "melhores momentos"
+        ]
+      },
+      {
+        "narration": "Ainda dá tempo de garantir aquele presente especial.",
+        "expression": "surprised",
+        "emphasis_words": [
+          "presente especial"
+        ]
+      },
+      {
+        "narration": "Visite nossa loja no Centro de Nilópolis hoje mesmo.",
+        "expression": "normal",
+        "emphasis_words": [
+          "Centro de Nilópolis"
+        ]
+      },
+      {
+        "narration": "Desejamos um dia cheio de luz e união a todos!",
+        "expression": "happy",
+        "emphasis_words": [
+          "cheio de luz"
+        ]
+      }
+    ],
+    "caption": "Um Feliz Natal cheio de luz, amor e momentos inesquecíveis para toda a família de Nilópolis! O Atelier de Óculos deseja que sua visão esteja sempre voltada para o que importa. Venha nos visitar no Centro ou chame no WhatsApp (21) 2693-1100! 🎅🎁 #AtelierDeOculos #Nilopolis #Natal2026 #OticaConsultiva"
+  },
+  "story": {
+    "frames": [
+      {
+        "slot": "morning",
+        "headline": "Feliz Natal Nilópolis",
+        "accent_line": "Atelier de Óculos deseja um dia iluminado",
+        "body": "Que sua celebração seja repleta de sorrisos e momentos especiais.",
+        "cta": "WHATSAPP • (21) 2693-1100",
+        "image_query": "bright morning christmas tree festive indoor",
+        "asset_name": "06_cliente_feliz.jpg"
+      },
+      {
+        "slot": "afternoon",
+        "headline": "Presentes de última hora",
+        "accent_line": "Encontre o óculos perfeito",
+        "body": "Passe no Centro de Nilópolis e garanta o visual ideal para as festas.",
+        "cta": "FALE CONOSCO • (21) 2693-1100",
+        "image_query": "afternoon sunlight through store window eyewear"
+      },
+      {
+        "slot": "evening",
+        "headline": "Boas Festas",
+        "accent_line": "Aproveite a ceia com quem você ama",
+        "body": "Deixe sua mensagem no WhatsApp para conversarmos amanhã cedo.",
+        "cta": "WHATSAPP • (21) 2693-1100",
+        "image_query": "calm evening warm christmas lights street nilopolis"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "holiday": "natal",
+  "source": "gemini:gemini-3.5-flash-lite"
+}
