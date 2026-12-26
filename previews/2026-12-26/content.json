@@ -8,42 +8,48 @@
         "accent_line": "Pré-orçamento online imediato",
         "body": "Envie sua receita no WhatsApp e confira.",
         "takeaway": "Rápido e prático",
-        "image_query": "woman looking at smartphone smiling optical store"
+        "image_query": "woman looking at smartphone smiling optical store",
+        "asset_name": "telas_01.jpg"
       },
       {
         "headline": "Curadoria de estilo exclusiva",
         "accent_line": "Encontre sua armação ideal",
         "body": "Nossa equipe ajuda a escolher o modelo perfeito para o seu rosto.",
         "takeaway": "Visagismo óptico",
-        "image_query": "optical store assistant helping customer choose frames"
+        "image_query": "optical store assistant helping customer choose frames",
+        "asset_name": "04_lentes_detalhe.jpg"
       },
       {
         "headline": "Proteção UV certificada",
         "accent_line": "Cuidado real com sua visão",
         "body": "Óculos de sol que protegem seus olhos com total segurança.",
         "takeaway": "Saúde visual",
-        "image_query": "stylish sunglasses on wooden display sun light"
+        "image_query": "stylish sunglasses on wooden display sun light",
+        "asset_name": "solar_04.jpg"
       },
       {
         "headline": "Lentes nacionais e importadas",
         "accent_line": "Tecnologia para o seu grau",
         "body": "Visão simples ou multifocais com adaptação acompanhada de perto.",
         "takeaway": "Nitidez e conforto",
-        "image_query": "optician adjusting modern lenses in laboratory"
+        "image_query": "optician adjusting modern lenses in laboratory",
+        "asset_name": "lentes_01.jpg"
       },
       {
         "headline": "Atendimento humanizado",
         "accent_line": "Perto de você no centro",
         "body": "Venha tomar um café conosco e conhecer nossa loja física.",
         "takeaway": "Atendimento acolhedor",
-        "image_query": "cozy modern optical store interior warm light"
+        "image_query": "cozy modern optical store interior warm light",
+        "asset_name": "armacoes_01.jpg"
       },
       {
         "headline": "Visite o Atelier de Óculos",
         "accent_line": "Estamos no Centro de Nilópolis",
         "body": "Rua Pedro Álvares Cabral, 141. Fale no WhatsApp (21) 2693-1100.",
         "takeaway": "Esperamos sua visita",
-        "image_query": "storefront optical shop downtown pedestrian street"
+        "image_query": "storefront optical shop downtown pedestrian street",
+        "asset_name": "06_cliente_feliz.jpg"
       }
     ],
     "caption": "Quer renovar seus óculos com atendimento exclusivo e sem complicação? No Atelier de Óculos, no Centro de Nilópolis, você encontra consultoria de visagismo, lentes de alta tecnologia e armações selecionadas. Envie a foto da sua receita para a nossa assistente virtual Loira no WhatsApp (21) 2693-1100 e faça um pré-orçamento imediato! Visite a gente na Rua Pedro Álvares Cabral, 141. #AtelierDeOculos #Nilopolis #OculosDeGrau #VisagismoOptico #NilopolisRJ"
