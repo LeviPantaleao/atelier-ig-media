@@ -1,10 +1,41 @@
 {
   "date": "2026-12-26",
-  "updated_at": "2026-12-26T09:42:22.201691-03:00",
+  "updated_at": "2026-12-26T12:13:27.615604-03:00",
   "topic": "Atendimento consultivo no Centro de Nilópolis e pré-orçamento online",
   "pillar": "Convite Presencial em Nilópolis",
   "holiday": null,
-  "carousel": [],
+  "carousel": [
+    {
+      "name": "slide_01.jpg",
+      "url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/2b59811c460c6735cbccb4480357724c8ec37939/previews/2026-12-26/carousel/slide_01.jpg",
+      "asset_name": "telas_01.jpg"
+    },
+    {
+      "name": "slide_02.jpg",
+      "url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/2d21d50acead2c11f35a6060078f1559f0a66164/previews/2026-12-26/carousel/slide_02.jpg",
+      "asset_name": "04_lentes_detalhe.jpg"
+    },
+    {
+      "name": "slide_03.jpg",
+      "url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/30d1419987e88cf7f723435d52d179a4e6a02090/previews/2026-12-26/carousel/slide_03.jpg",
+      "asset_name": "solar_04.jpg"
+    },
+    {
+      "name": "slide_04.jpg",
+      "url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/daa72bf9ad685903e7052f0858d3060df74b8157/previews/2026-12-26/carousel/slide_04.jpg",
+      "asset_name": "lentes_01.jpg"
+    },
+    {
+      "name": "slide_05.jpg",
+      "url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/e091e718f8e43a40511bc081e4695a18e9155b48/previews/2026-12-26/carousel/slide_05.jpg",
+      "asset_name": "armacoes_01.jpg"
+    },
+    {
+      "name": "slide_06.jpg",
+      "url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/fcb218866b296b96805ffc73b0c2aefa0c7a973e/previews/2026-12-26/carousel/slide_06.jpg",
+      "asset_name": "06_cliente_feliz.jpg"
+    }
+  ],
   "stories": {
     "morning": {
       "name": "story_morning.jpg",
@@ -17,7 +48,8 @@
     "story_ids": [
       "18111282059139106"
     ],
-    "last_published_at": "2026-12-26T09:42:24.469555-03:00"
+    "last_published_at": "2026-12-26T12:13:36.055750-03:00",
+    "carousel_id": "17950830348370335"
   },
-  "content_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/67373eee8eac161fc905a859a79cfdfdd556716c/previews/2026-12-26/content.json"
+  "content_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/63b62cda29d88c8f4ecbdfa152a7487d70352e0b/previews/2026-12-26/content.json"
 }
