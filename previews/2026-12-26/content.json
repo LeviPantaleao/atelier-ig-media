@@ -1,0 +1,130 @@
+{
+  "pillar": "Convite Presencial em Nilópolis",
+  "topic": "Atendimento consultivo no Centro de Nilópolis e pré-orçamento online",
+  "carousel": {
+    "slides": [
+      {
+        "headline": "Óculos novos sem sair de casa",
+        "accent_line": "Pré-orçamento online imediato",
+        "body": "Envie sua receita no WhatsApp e confira.",
+        "takeaway": "Rápido e prático",
+        "image_query": "woman looking at smartphone smiling optical store"
+      },
+      {
+        "headline": "Curadoria de estilo exclusiva",
+        "accent_line": "Encontre sua armação ideal",
+        "body": "Nossa equipe ajuda a escolher o modelo perfeito para o seu rosto.",
+        "takeaway": "Visagismo óptico",
+        "image_query": "optical store assistant helping customer choose frames"
+      },
+      {
+        "headline": "Proteção UV certificada",
+        "accent_line": "Cuidado real com sua visão",
+        "body": "Óculos de sol que protegem seus olhos com total segurança.",
+        "takeaway": "Saúde visual",
+        "image_query": "stylish sunglasses on wooden display sun light"
+      },
+      {
+        "headline": "Lentes nacionais e importadas",
+        "accent_line": "Tecnologia para o seu grau",
+        "body": "Visão simples ou multifocais com adaptação acompanhada de perto.",
+        "takeaway": "Nitidez e conforto",
+        "image_query": "optician adjusting modern lenses in laboratory"
+      },
+      {
+        "headline": "Atendimento humanizado",
+        "accent_line": "Perto de você no centro",
+        "body": "Venha tomar um café conosco e conhecer nossa loja física.",
+        "takeaway": "Atendimento acolhedor",
+        "image_query": "cozy modern optical store interior warm light"
+      },
+      {
+        "headline": "Visite o Atelier de Óculos",
+        "accent_line": "Estamos no Centro de Nilópolis",
+        "body": "Rua Pedro Álvares Cabral, 141. Fale no WhatsApp (21) 2693-1100.",
+        "takeaway": "Esperamos sua visita",
+        "image_query": "storefront optical shop downtown pedestrian street"
+      }
+    ],
+    "caption": "Quer renovar seus óculos com atendimento exclusivo e sem complicação? No Atelier de Óculos, no Centro de Nilópolis, você encontra consultoria de visagismo, lentes de alta tecnologia e armações selecionadas. Envie a foto da sua receita para a nossa assistente virtual Loira no WhatsApp (21) 2693-1100 e faça um pré-orçamento imediato! Visite a gente na Rua Pedro Álvares Cabral, 141. #AtelierDeOculos #Nilopolis #OculosDeGrau #VisagismoOptico #NilopolisRJ"
+  },
+  "reel": {
+    "cover_headline": "Como fazer orçamento",
+    "cover_accent": "Sem sair de casa",
+    "cover_expression": "excited",
+    "beats": [
+      {
+        "narration": "Quer saber o preço do seu óculos novo?",
+        "expression": "happy",
+        "emphasis_words": [
+          "preço",
+          "óculos novo"
+        ]
+      },
+      {
+        "narration": "Basta tirar uma foto da sua receita médica.",
+        "expression": "normal",
+        "emphasis_words": [
+          "foto",
+          "receita médica"
+        ]
+      },
+      {
+        "narration": "Envie para o WhatsApp do Atelier de Óculos.",
+        "expression": "excited",
+        "emphasis_words": [
+          "WhatsApp",
+          "Atelier de Óculos"
+        ]
+      },
+      {
+        "narration": "Nossa assistente Loira faz seu pré-orçamento agora.",
+        "expression": "happy",
+        "emphasis_words": [
+          "pré-orçamento",
+          "Loira"
+        ]
+      },
+      {
+        "narration": "Venha nos visitar no Centro de Nilópolis!",
+        "expression": "excited",
+        "emphasis_words": [
+          "Centro de Nilópolis"
+        ]
+      }
+    ],
+    "caption": "Fazer seu óculos novo ficou muito mais fácil! Mande a foto da receita para o nosso WhatsApp (21) 2693-1100 ou venha tomar um café na Rua Pedro Álvares Cabral, 141, Centro de Nilópolis. #AtelierDeOculos #Nilopolis #Optica #OculosDeSol #Visagismo"
+  },
+  "story": {
+    "frames": [
+      {
+        "slot": "morning",
+        "headline": "Bom dia, Nilópolis!",
+        "accent_line": "Atelier de Óculos aberto",
+        "body": "Comece o sábado cuidando da sua visão com carinho.",
+        "cta": "WHATSAPP • (21) 2693-1100",
+        "image_query": "bright morning optical store interior welcome",
+        "asset_name": "armacoes_01.jpg"
+      },
+      {
+        "slot": "afternoon",
+        "headline": "Procurando armação nova?",
+        "accent_line": "Consultoria de estilo",
+        "body": "Passe no Centro de Nilópolis e encontre seu modelo ideal hoje.",
+        "cta": "FALE CONOSCO • (21) 2693-1100",
+        "image_query": "afternoon lifestyle optical store shopping"
+      },
+      {
+        "slot": "evening",
+        "headline": "Atendimento encerrado por hoje",
+        "accent_line": "Deixe sua mensagem",
+        "body": "Fale no WhatsApp agora e respondemos assim que abrirmos.",
+        "cta": "WHATSAPP • (21) 2693-1100",
+        "image_query": "calm evening optical storefront lights on"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "holiday": null,
+  "source": "gemini:gemini-3.5-flash-lite"
+}
