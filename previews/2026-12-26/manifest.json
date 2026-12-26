@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-26",
+  "updated_at": "2026-12-26T09:42:22.201691-03:00",
+  "topic": "Atendimento consultivo no Centro de Nilópolis e pré-orçamento online",
+  "pillar": "Convite Presencial em Nilópolis",
+  "holiday": null,
+  "carousel": [],
+  "stories": {
+    "morning": {
+      "name": "story_morning.jpg",
+      "url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/acda0fe94da4eb64b57171a646729205b22165d2/previews/2026-12-26/stories/story_morning.jpg",
+      "asset_name": "armacoes_01.jpg"
+    }
+  },
+  "reel": {},
+  "published": {
+    "story_ids": [
+      "18111282059139106"
+    ],
+    "last_published_at": "2026-12-26T09:42:24.469555-03:00"
+  },
+  "content_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/67373eee8eac161fc905a859a79cfdfdd556716c/previews/2026-12-26/content.json"
+}
