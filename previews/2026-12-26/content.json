@@ -118,7 +118,8 @@
         "accent_line": "Consultoria de estilo",
         "body": "Passe no Centro de Nilópolis e encontre seu modelo ideal hoje.",
         "cta": "FALE CONOSCO • (21) 2693-1100",
-        "image_query": "afternoon lifestyle optical store shopping"
+        "image_query": "afternoon lifestyle optical store shopping",
+        "asset_name": "armacoes_01.jpg"
       },
       {
         "slot": "evening",
