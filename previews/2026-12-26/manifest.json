@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updated_at": "2026-12-26T14:42:28.918509-03:00",
+  "updated_at": "2026-12-26T18:12:17.680391-03:00",
   "topic": "Atendimento consultivo no Centro de Nilópolis e pré-orçamento online",
   "pillar": "Convite Presencial em Nilópolis",
   "holiday": null,
@@ -46,15 +46,20 @@
       "name": "story_afternoon.jpg",
       "url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/9a9f23ac3e765c56a2c3f34ca4074c857e6b2773/previews/2026-12-26/stories/story_afternoon.jpg",
       "asset_name": "armacoes_01.jpg"
+    },
+    "evening": {
+      "name": "story_evening.jpg",
+      "url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/9488da0cfcdea4f9c19f93219f6a4e62da9190ad/previews/2026-12-26/stories/story_evening.jpg",
+      "asset_name": "armacoes_01.jpg"
     }
   },
   "reel": {},
   "published": {
     "story_ids": [
-      "18396045085234636"
+      "17971891503236027"
     ],
-    "last_published_at": "2026-12-26T14:42:31.344959-03:00",
+    "last_published_at": "2026-12-26T18:12:20.062027-03:00",
     "carousel_id": "17950830348370335"
   },
-  "content_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/b1afebfa9fda7959ce45bb9f429618bc372786a0/previews/2026-12-26/content.json"
+  "content_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/a9cd4e58e56f4abdf6821b767897bdcc2bda5706/previews/2026-12-26/content.json"
 }
