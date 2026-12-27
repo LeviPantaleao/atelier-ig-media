@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-27",
+  "updated_at": "2026-12-27T14:42:27.871754-03:00",
+  "topic": "Pré-orçamento rápido enviando a foto da receita no WhatsApp",
+  "pillar": "Dica Rápida & Chamada",
+  "holiday": null,
+  "carousel": [],
+  "stories": {
+    "afternoon": {
+      "name": "story_afternoon.jpg",
+      "url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/53583d2944b16fbe6a4375061072d261243f465b/previews/2026-12-27/stories/story_afternoon.jpg",
+      "asset_name": "exame_01.jpg"
+    }
+  },
+  "reel": {},
+  "published": {
+    "story_ids": [
+      "18195901009420338"
+    ],
+    "last_published_at": "2026-12-27T14:42:30.248670-03:00"
+  },
+  "content_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/6775e29e152d375b6f510a2a465bc163276bcc4e/previews/2026-12-27/content.json"
+}
