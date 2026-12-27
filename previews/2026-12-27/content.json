@@ -1,0 +1,126 @@
+{
+  "pillar": "Dica Rápida & Chamada",
+  "topic": "Pré-orçamento rápido enviando a foto da receita no WhatsApp",
+  "carousel": {
+    "slides": [
+      {
+        "headline": "Quer saber o valor do seu óculos?",
+        "accent_line": "Sem sair de casa",
+        "body": "Faça seu pré-orçamento rápido enviando a foto da sua receita.",
+        "takeaway": "Praticidade para você",
+        "image_query": "woman holding a glasses prescription smiling"
+      },
+      {
+        "headline": "1. Pegue sua receita médica",
+        "accent_line": "Passo 1",
+        "body": "Certifique-se de que a foto da sua receita de grau ou multifocal esteja bem nítida e legível.",
+        "takeaway": "Foto nítida ajuda muito",
+        "image_query": "close up of doctor prescription paper on a table"
+      },
+      {
+        "headline": "2. Abra nosso WhatsApp",
+        "accent_line": "Passo 2",
+        "body": "Entre em contato diretamente com a nossa assistente virtual Loira pelo número (21) 2693-1100.",
+        "takeaway": "Atendimento ágil",
+        "image_query": "person holding smartphone typing message"
+      },
+      {
+        "headline": "3. Envie a foto da receita",
+        "accent_line": "Passo 3",
+        "body": "Mande a imagem da receita no chat e receba orientações iniciais de forma imediata e prática.",
+        "takeaway": "Simples e direto",
+        "image_query": "smartphone showing photo sharing chat screen"
+      },
+      {
+        "headline": "4. Tire suas dúvidas",
+        "accent_line": "Passo 4",
+        "body": "Converse com nossa equipe sobre as melhores opções de lentes e armações para o seu estilo.",
+        "takeaway": "Consultoria personalizada",
+        "image_query": "optician consulting client in modern store"
+      },
+      {
+        "headline": "Visite o Atelier de Óculos",
+        "accent_line": "Centro de Nilópolis - RJ",
+        "body": "Esperamos sua mensagem no WhatsApp (21) 2693-1100 ou venha nos visitar na Rua Pedro Álveres Cabral, 141.",
+        "takeaway": "Esperamos você",
+        "image_query": "modern optical store interior warm lighting"
+      }
+    ],
+    "caption": "Quer planejar seu próximo óculos de grau com total praticidade? No Atelier de Óculos você faz seu pré-orçamento de forma rápida e sem complicações! Basta enviar a foto da sua receita no WhatsApp (21) 2693-1100 e nossa assistente virtual Loira te ajuda com tudo. Prefere atendimento presencial? Estamos no Centro de Nilópolis, na Rua Pedro Álveres Cabral, 141. Venha cuidar da sua visão com quem entende! #AtelierDeOculos #Nilopolis #OculosDeGrau #VisagismoOptico #NilopolisRJ"
+  },
+  "reel": {
+    "cover_headline": "Faça seu orçamento",
+    "cover_accent": "Pelo WhatsApp",
+    "cover_expression": "happy",
+    "beats": [
+      {
+        "narration": "Precisa trocar de óculos mas está sem tempo?",
+        "expression": "surprised",
+        "emphasis_words": [
+          "sem tempo"
+        ]
+      },
+      {
+        "narration": "No Atelier de Óculos resolvemos isso agora para você.",
+        "expression": "normal",
+        "emphasis_words": [
+          "agora"
+        ]
+      },
+      {
+        "narration": "Basta tirar uma foto da sua receita médica.",
+        "expression": "excited",
+        "emphasis_words": [
+          "foto da sua receita"
+        ]
+      },
+      {
+        "narration": "E enviar para o nosso WhatsApp com facilidade.",
+        "expression": "happy",
+        "emphasis_words": [
+          "WhatsApp"
+        ]
+      },
+      {
+        "narration": "Chame no (21) 2693-1100 e confira os valores hoje mesmo.",
+        "expression": "excited",
+        "emphasis_words": [
+          "(21) 2693-1100"
+        ]
+      }
+    ],
+    "caption": "Praticidade que fala? Envie a foto da sua receita no WhatsApp (21) 2693-1100 e faça seu pré-orçamento em minutos! Atelier de Óculos no Centro de Nilópolis, RJ. #AtelierDeOculos #Nilopolis #OculosDeSol #Lentes #NilopolisRJ"
+  },
+  "story": {
+    "frames": [
+      {
+        "slot": "morning",
+        "headline": "Domingo com atendimento online",
+        "accent_line": "Inicie sua semana planejando",
+        "body": "Envie sua receita e tire dúvidas pelo WhatsApp.",
+        "cta": "WHATSAPP • (21) 2693-1100",
+        "image_query": "bright morning optical store facade"
+      },
+      {
+        "slot": "afternoon",
+        "headline": "Pré-orçamento rápido",
+        "accent_line": "Sem sair de casa",
+        "body": "Mande a foto da receita para nossa assistente Loira.",
+        "cta": "FALE CONOSCO • (21) 2693-1100",
+        "image_query": "afternoon cozy coffee and glasses on wooden table",
+        "asset_name": "exame_01.jpg"
+      },
+      {
+        "slot": "evening",
+        "headline": "Encerrando por hoje",
+        "accent_line": "Deixe sua mensagem",
+        "body": "Responderemos bem cedinho no próximo horário comercial.",
+        "cta": "WHATSAPP • (21) 2693-1100",
+        "image_query": "calm sunset evening city street nilopolis"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "holiday": null,
+  "source": "gemini:gemini-3.5-flash-lite"
+}
