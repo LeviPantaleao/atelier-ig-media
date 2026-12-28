@@ -1,0 +1,126 @@
+{
+  "pillar": "Visagismo Óptico",
+  "topic": "Como escolher a armação certa para o formato do rosto sem errar no conforto nem no estilo",
+  "carousel": {
+    "slides": [
+      {
+        "headline": "A escolha perfeita",
+        "accent_line": "Para o seu rosto",
+        "body": "Descubra como aliar conforto e estilo no dia a dia.",
+        "takeaway": "Armação ideal para você",
+        "image_query": "woman trying stylish glasses in modern boutique"
+      },
+      {
+        "headline": "Rosto Redondo",
+        "accent_line": "Valorize seus traços",
+        "body": "Armações geométricas ou retangulares ajudam a criar linhas mais definidas e alongam visualmente o rosto com leveza.",
+        "takeaway": "Prefira linhas retas",
+        "image_query": "rectangular glasses on bright clean background"
+      },
+      {
+        "headline": "Rosto Quadrado",
+        "accent_line": "Suavize o visual",
+        "body": "Modelos arredondados ou ovais quebram a forte marcação do maxilar e trazem harmonia e delicadeza para a expressão.",
+        "takeaway": "Aposte em curvas suaves",
+        "image_query": "round stylish glasses on wooden surface"
+      },
+      {
+        "headline": "Rosto Oval",
+        "accent_line": "Versatilidade total",
+        "body": "Esse formato é muito versátil e combina com quase todos os estilos de armação. O segredo é manter a proporção correta.",
+        "takeaway": "Quase tudo combina",
+        "image_query": "cat eye stylish glasses on minimalist shelf"
+      },
+      {
+        "headline": "O Tamanho Certo",
+        "accent_line": "Conforto em primeiro lugar",
+        "body": "A parte superior deve acompanhar a linha das sobrancelhas e a base não pode encostar nas bochechas ao sorrir.",
+        "takeaway": "Atenção ao apoio nasal",
+        "image_query": "person adjusting comfortable glasses on face"
+      },
+      {
+        "headline": "Visagismo no Atelier",
+        "accent_line": "Atendimento exclusivo",
+        "body": "Venha receber uma consultoria personalizada no Centro de Nilópolis, RJ. Fale conosco pelo WhatsApp (21) 2693-1100.",
+        "takeaway": "Visite nossa loja",
+        "image_query": "modern optical store interior warm lighting"
+      }
+    ],
+    "caption": "Achar a armação perfeita vai muito além da estética: é sobre conforto, proporção e identidade! No Atelier de Óculos, unimos visagismo óptico e atendimento humanizado para encontrar o modelo que combina perfeitamente com você. Visite nossa loja na Rua Pedro Álvares Cabral, 141 — Centro, Nilópolis - RJ, ou envie sua receita para a Loira no WhatsApp (21) 2693-1100. #AtelierDeOculos #VisagismoOptico #Nilopolis #OculosDeGrau #EstiloEConforto"
+  },
+  "reel": {
+    "cover_headline": "Armação certa",
+    "cover_accent": "Sem erro!",
+    "cover_expression": "happy",
+    "beats": [
+      {
+        "narration": "Errar o óculos nunca mais!",
+        "expression": "excited",
+        "emphasis_words": [
+          "nunca mais"
+        ]
+      },
+      {
+        "narration": "Escolher o modelo ideal parece difícil?",
+        "expression": "confused",
+        "emphasis_words": [
+          "difícil"
+        ]
+      },
+      {
+        "narration": "Observe sempre o formato do seu rosto.",
+        "expression": "normal",
+        "emphasis_words": [
+          "formato do rosto"
+        ]
+      },
+      {
+        "narration": "Linhas retas equilibram rostos mais arredondados.",
+        "expression": "happy",
+        "emphasis_words": [
+          "Linhas retas"
+        ]
+      },
+      {
+        "narration": "Venha descobrir o seu estilo no Atelier de Óculos!",
+        "expression": "excited",
+        "emphasis_words": [
+          "Atelier de Óculos"
+        ]
+      }
+    ],
+    "caption": "Quer acertar em cheio na escolha da sua nova armação? Venha tomar um café conosco no Centro de Nilópolis, RJ, ou mande sua receita para o nosso WhatsApp (21) 2693-1100! #AtelierDeOculos #Nilopolis #Visagismo #OculosDeSol #Curadoria"
+  },
+  "story": {
+    "frames": [
+      {
+        "slot": "morning",
+        "headline": "Bom dia com estilo!",
+        "accent_line": "Atelier de Óculos aberto",
+        "body": "Comece a semana cuidando da sua visão com consultoria especializada.",
+        "cta": "WHATSAPP • (21) 2693-1100",
+        "image_query": "bright morning optical store storefront",
+        "asset_name": "06_cliente_feliz.jpg"
+      },
+      {
+        "slot": "afternoon",
+        "headline": "Precisa de óculos novos?",
+        "accent_line": "Atendimento rápido hoje",
+        "body": "Envie a foto da sua receita para a assistente Loira e adiante seu pré-orçamento.",
+        "cta": "FALE CONOSCO • (21) 2693-1100",
+        "image_query": "smartphone showing prescription with glasses on table"
+      },
+      {
+        "slot": "evening",
+        "headline": "Fim do expediente",
+        "accent_line": "Deixe sua mensagem",
+        "body": "Amanhã cedinho retomamos nossos atendimentos com todo carinho para você.",
+        "cta": "WHATSAPP • (21) 2693-1100",
+        "image_query": "calm sunset evening scene downtown nilopolis"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "holiday": null,
+  "source": "gemini:gemini-3.5-flash-lite"
+}
