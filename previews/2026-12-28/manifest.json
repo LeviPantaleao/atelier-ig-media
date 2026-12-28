@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-28",
+  "updated_at": "2026-12-28T09:42:33.660748-03:00",
+  "topic": "Como escolher a armação certa para o formato do rosto sem errar no conforto nem no estilo",
+  "pillar": "Visagismo Óptico",
+  "holiday": null,
+  "carousel": [],
+  "stories": {
+    "morning": {
+      "name": "story_morning.jpg",
+      "url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/4ec1315ed1646ceaa3df1bf798db625d1b9237b5/previews/2026-12-28/stories/story_morning.jpg",
+      "asset_name": "06_cliente_feliz.jpg"
+    }
+  },
+  "reel": {},
+  "published": {
+    "story_ids": [
+      "17993228819882449"
+    ],
+    "last_published_at": "2026-12-28T09:42:36.658961-03:00"
+  },
+  "content_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/0a0096e687d8f1ea41a4b7b3955af9c46cc83904/previews/2026-12-28/content.json"
+}
