@@ -114,7 +114,8 @@
         "accent_line": "Atendimento rápido hoje",
         "body": "Envie a foto da sua receita para a assistente Loira e adiante seu pré-orçamento.",
         "cta": "FALE CONOSCO • (21) 2693-1100",
-        "image_query": "smartphone showing prescription with glasses on table"
+        "image_query": "smartphone showing prescription with glasses on table",
+        "asset_name": "02_cansaco_dor.jpg"
       },
       {
         "slot": "evening",
