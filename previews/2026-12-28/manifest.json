@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updated_at": "2026-12-28T12:13:09.717900-03:00",
+  "updated_at": "2026-12-28T14:42:38.528099-03:00",
   "topic": "Como escolher a armação certa para o formato do rosto sem errar no conforto nem no estilo",
   "pillar": "Visagismo Óptico",
   "holiday": null,
@@ -41,15 +41,20 @@
       "name": "story_morning.jpg",
       "url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/4ec1315ed1646ceaa3df1bf798db625d1b9237b5/previews/2026-12-28/stories/story_morning.jpg",
       "asset_name": "06_cliente_feliz.jpg"
+    },
+    "afternoon": {
+      "name": "story_afternoon.jpg",
+      "url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/415eb6908586b897dcf25eebe0695061ce06d363/previews/2026-12-28/stories/story_afternoon.jpg",
+      "asset_name": "02_cansaco_dor.jpg"
     }
   },
   "reel": {},
   "published": {
     "story_ids": [
-      "17993228819882449"
+      "18118778117242794"
     ],
-    "last_published_at": "2026-12-28T12:13:22.082727-03:00",
+    "last_published_at": "2026-12-28T14:42:41.294200-03:00",
     "carousel_id": "18150422707519260"
   },
-  "content_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/5dc812d90aa92f4cf796582972a9eb45d55b0d5a/previews/2026-12-28/content.json"
+  "content_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/ca19bb6a684276664b02dd76e9c030868323c8f9/previews/2026-12-28/content.json"
 }
