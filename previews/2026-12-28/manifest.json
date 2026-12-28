@@ -1,10 +1,41 @@
 {
   "date": "2026-12-28",
-  "updated_at": "2026-12-28T09:42:33.660748-03:00",
+  "updated_at": "2026-12-28T12:13:09.717900-03:00",
   "topic": "Como escolher a armação certa para o formato do rosto sem errar no conforto nem no estilo",
   "pillar": "Visagismo Óptico",
   "holiday": null,
-  "carousel": [],
+  "carousel": [
+    {
+      "name": "slide_01.jpg",
+      "url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/1e4a550a9b17a86a948f44fdbc6c91b2b131c640/previews/2026-12-28/carousel/slide_01.jpg",
+      "asset_name": "01_capa_oculos.jpg"
+    },
+    {
+      "name": "slide_02.jpg",
+      "url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/7ca7562f1e23889e7ec117804bf34018ef03afa6/previews/2026-12-28/carousel/slide_02.jpg",
+      "asset_name": "03_rosto_sobrancelha.jpg"
+    },
+    {
+      "name": "slide_03.jpg",
+      "url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/29062dedf3e64d8488ebb5172a48edfe5a950bba/previews/2026-12-28/carousel/slide_03.jpg",
+      "asset_name": "visagismo_02.jpg"
+    },
+    {
+      "name": "slide_04.jpg",
+      "url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/56075818d78f3512a67253060bf9b8c431a5915c/previews/2026-12-28/carousel/slide_04.jpg",
+      "asset_name": "visagismo_04.jpg"
+    },
+    {
+      "name": "slide_05.jpg",
+      "url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/2ca236382d12c62668b662e4f110c32ef88f0f29/previews/2026-12-28/carousel/slide_05.jpg",
+      "asset_name": "visagismo_03.jpg"
+    },
+    {
+      "name": "slide_06.jpg",
+      "url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/8d740111d7fad1ee3d6afded4de9648cb1f4f9f2/previews/2026-12-28/carousel/slide_06.jpg",
+      "asset_name": "armacoes_01.jpg"
+    }
+  ],
   "stories": {
     "morning": {
       "name": "story_morning.jpg",
@@ -17,7 +48,8 @@
     "story_ids": [
       "17993228819882449"
     ],
-    "last_published_at": "2026-12-28T09:42:36.658961-03:00"
+    "last_published_at": "2026-12-28T12:13:22.082727-03:00",
+    "carousel_id": "18150422707519260"
   },
-  "content_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/0a0096e687d8f1ea41a4b7b3955af9c46cc83904/previews/2026-12-28/content.json"
+  "content_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/5dc812d90aa92f4cf796582972a9eb45d55b0d5a/previews/2026-12-28/content.json"
 }
