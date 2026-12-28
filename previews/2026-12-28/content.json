@@ -8,42 +8,48 @@
         "accent_line": "Para o seu rosto",
         "body": "Descubra como aliar conforto e estilo no dia a dia.",
         "takeaway": "Armação ideal para você",
-        "image_query": "woman trying stylish glasses in modern boutique"
+        "image_query": "woman trying stylish glasses in modern boutique",
+        "asset_name": "01_capa_oculos.jpg"
       },
       {
         "headline": "Rosto Redondo",
         "accent_line": "Valorize seus traços",
         "body": "Armações geométricas ou retangulares ajudam a criar linhas mais definidas e alongam visualmente o rosto com leveza.",
         "takeaway": "Prefira linhas retas",
-        "image_query": "rectangular glasses on bright clean background"
+        "image_query": "rectangular glasses on bright clean background",
+        "asset_name": "03_rosto_sobrancelha.jpg"
       },
       {
         "headline": "Rosto Quadrado",
         "accent_line": "Suavize o visual",
         "body": "Modelos arredondados ou ovais quebram a forte marcação do maxilar e trazem harmonia e delicadeza para a expressão.",
         "takeaway": "Aposte em curvas suaves",
-        "image_query": "round stylish glasses on wooden surface"
+        "image_query": "round stylish glasses on wooden surface",
+        "asset_name": "visagismo_02.jpg"
       },
       {
         "headline": "Rosto Oval",
         "accent_line": "Versatilidade total",
         "body": "Esse formato é muito versátil e combina com quase todos os estilos de armação. O segredo é manter a proporção correta.",
         "takeaway": "Quase tudo combina",
-        "image_query": "cat eye stylish glasses on minimalist shelf"
+        "image_query": "cat eye stylish glasses on minimalist shelf",
+        "asset_name": "visagismo_04.jpg"
       },
       {
         "headline": "O Tamanho Certo",
         "accent_line": "Conforto em primeiro lugar",
         "body": "A parte superior deve acompanhar a linha das sobrancelhas e a base não pode encostar nas bochechas ao sorrir.",
         "takeaway": "Atenção ao apoio nasal",
-        "image_query": "person adjusting comfortable glasses on face"
+        "image_query": "person adjusting comfortable glasses on face",
+        "asset_name": "visagismo_03.jpg"
       },
       {
         "headline": "Visagismo no Atelier",
         "accent_line": "Atendimento exclusivo",
         "body": "Venha receber uma consultoria personalizada no Centro de Nilópolis, RJ. Fale conosco pelo WhatsApp (21) 2693-1100.",
         "takeaway": "Visite nossa loja",
-        "image_query": "modern optical store interior warm lighting"
+        "image_query": "modern optical store interior warm lighting",
+        "asset_name": "armacoes_01.jpg"
       }
     ],
     "caption": "Achar a armação perfeita vai muito além da estética: é sobre conforto, proporção e identidade! No Atelier de Óculos, unimos visagismo óptico e atendimento humanizado para encontrar o modelo que combina perfeitamente com você. Visite nossa loja na Rua Pedro Álvares Cabral, 141 — Centro, Nilópolis - RJ, ou envie sua receita para a Loira no WhatsApp (21) 2693-1100. #AtelierDeOculos #VisagismoOptico #Nilopolis #OculosDeGrau #EstiloEConforto"
