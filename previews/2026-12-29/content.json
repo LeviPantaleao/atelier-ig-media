@@ -113,7 +113,8 @@
         "accent_line": "Lentes com antirreflexo",
         "body": "Descubra como nossas lentes melhoram sua rotina vespertina.",
         "cta": "FALE CONOSCO • (21) 2693-1100",
-        "image_query": "afternoon natural lighting on stylish optical frames"
+        "image_query": "afternoon natural lighting on stylish optical frames",
+        "asset_name": "armacoes_01.jpg"
       },
       {
         "slot": "evening",
