@@ -1,0 +1,131 @@
+{
+  "pillar": "Educativo de Lentes",
+  "topic": "Lentes multifocais, antirreflexo e lentes finas no dia a dia",
+  "carousel": {
+    "slides": [
+      {
+        "headline": "O que realmente faz diferença nas lentes?",
+        "accent_line": "Conforto visual no dia a dia",
+        "body": "Descubra como escolher a lente certa para a sua rotina.",
+        "takeaway": "Escolha certa",
+        "image_query": "stylish eyeglasses on clean minimalist wooden desk"
+      },
+      {
+        "headline": "Visão nítida em todas as distâncias",
+        "accent_line": "Lentes multifocais",
+        "body": "Elas eliminam a troca constante de óculos para perto e para longe, trazendo fluidez para o seu dia.",
+        "takeaway": "Praticidade total",
+        "image_query": "person wearing modern progressive glasses reading magazine indoors"
+      },
+      {
+        "headline": "Adeus aos reflexos incômodos",
+        "accent_line": "Tratamento antirreflexo",
+        "body": "Reduz o brilho de telas e faróis, aumentando a nitidez e diminuindo o cansaço visual no fim do dia.",
+        "takeaway": "Menos cansaço",
+        "image_query": "woman working comfortably on laptop wearing glasses with antireflective coating"
+      },
+      {
+        "headline": "Mais leveza para graus altos",
+        "accent_line": "Lentes finas",
+        "body": "Materiais de alto índice de refração reduzem a espessura e o peso da armação, garantindo estética impecável.",
+        "takeaway": "Leveza e estilo",
+        "image_query": "close up of stylish lightweight optical frames on a neutral background"
+      },
+      {
+        "headline": "Proteção UV indispensável",
+        "accent_line": "Cuidado com os olhos",
+        "body": "Lentes com proteção certificada bloqueiam os raios solares nocivos, cuidando da sua saúde visual o ano todo.",
+        "takeaway": "Saúde em dia",
+        "image_query": "sunlight filtering through modern eyewear on warm sunny day"
+      },
+      {
+        "headline": "Vamos cuidar da sua visão hoje?",
+        "accent_line": "Atelier de Óculos",
+        "body": "Envie sua receita no WhatsApp ou venha nos visitar no Centro de Nilópolis, RJ.",
+        "takeaway": "Fale conosco",
+        "image_query": "welcoming optical store interior with friendly lighting in Nilopolis"
+      }
+    ],
+    "caption": "Saber escolher entre lentes multifocais, antirreflexo ou opções mais finas muda completamente a sua experiência visual. No Atelier de Óculos, fazemos uma consultoria de visagismo óptico para entender exatamente o que sua rotina precisa. Venha nos visitar na Rua Pedro Álvares Cabral, 141, Centro, Nilópolis - RJ, ou envie uma foto da sua receita para a assistente virtual Loira pelo WhatsApp (21) 2693-1100. #AtelierDeOculos #OticaNilopolis #LentesDeGrau #Multifocal #CentroDeNilopolis"
+  },
+  "reel": {
+    "cover_headline": "O segredo das lentes",
+    "cover_accent": "para o seu dia",
+    "cover_expression": "happy",
+    "beats": [
+      {
+        "narration": "Cansada de trocar de óculos o tempo todo?",
+        "expression": "curious",
+        "emphasis_words": [
+          "trocar",
+          "óculos"
+        ]
+      },
+      {
+        "narration": "As lentes multifocais unem perto e longe em uma só.",
+        "expression": "happy",
+        "emphasis_words": [
+          "multifocais",
+          "perto e longe"
+        ]
+      },
+      {
+        "narration": "Quer mais conforto contra o brilho das telas?",
+        "expression": "normal",
+        "emphasis_words": [
+          "conforto",
+          "telas"
+        ]
+      },
+      {
+        "narration": "O tratamento antirreflexo faz toda a diferença.",
+        "expression": "excited",
+        "emphasis_words": [
+          "antirreflexo",
+          "diferença"
+        ]
+      },
+      {
+        "narration": "Fale com a gente no Atelier de Óculos hoje mesmo!",
+        "expression": "happy",
+        "emphasis_words": [
+          "Atelier de Óculos",
+          "WhatsApp"
+        ]
+      }
+    ],
+    "caption": "Quer entender qual lente funciona melhor para o seu grau e rotina? Mande uma mensagem para a Loira no WhatsApp (21) 2693-1100 ou visite o Atelier de Óculos no Centro de Nilópolis, RJ. #AtelierDeOculos #VisaoSaudavel #Nilopolis #OticaConsultiva"
+  },
+  "story": {
+    "frames": [
+      {
+        "slot": "morning",
+        "headline": "Bom dia com visão clara!",
+        "accent_line": "Atelier de Óculos aberto",
+        "body": "Comece o dia enxergando o melhor da vida com conforto.",
+        "cta": "WHATSAPP • (21) 2693-1100",
+        "image_query": "bright morning scene inside modern optical store",
+        "asset_name": "__SCENARIO__"
+      },
+      {
+        "slot": "afternoon",
+        "headline": "Cansaço visual no trabalho?",
+        "accent_line": "Lentes com antirreflexo",
+        "body": "Descubra como nossas lentes melhoram sua rotina vespertina.",
+        "cta": "FALE CONOSCO • (21) 2693-1100",
+        "image_query": "afternoon natural lighting on stylish optical frames"
+      },
+      {
+        "slot": "evening",
+        "headline": "Fechando o expediente",
+        "accent_line": "Atendimento amanhã cedo",
+        "body": "Deixe sua receita no WhatsApp e garanta seu orçamento.",
+        "cta": "WHATSAPP • (21) 2693-1100",
+        "image_query": "calm warm interior lighting of optical shop at dusk"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "holiday": null,
+  "source": "gemini:gemini-3.5-flash-lite"
+}
