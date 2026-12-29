@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updated_at": "2026-12-29T18:12:23.302176-03:00",
+  "updated_at": "2026-12-29T19:14:00.573332-03:00",
   "topic": "Lentes multifocais, antirreflexo e lentes finas no dia a dia",
   "pillar": "Educativo de Lentes",
   "holiday": null,
@@ -22,12 +22,19 @@
       "asset_name": "exame_01.jpg"
     }
   },
-  "reel": {},
+  "reel": {
+    "video_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/2377aeb8bcfd4bf01b3ec63e2a9ee838f61fcd10/previews/2026-12-29/reel/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/c14a4911f27ef87a90fb319e70d3980c90125c4e/previews/2026-12-29/reel/cover.jpg",
+    "duration_sec": 17.71,
+    "codec_mode": "ffmpeg_h264",
+    "tts_engine": "edge_tts:pt-BR-ThalitaMultilingualNeural"
+  },
   "published": {
     "story_ids": [
       "18099655538172792"
     ],
-    "last_published_at": "2026-12-29T18:12:25.742066-03:00"
+    "last_published_at": "2026-12-29T19:14:06.001355-03:00",
+    "reel_id": "18224996158359182"
   },
-  "content_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/da217a4082c9ce384015ca1deada8850c4bec828/previews/2026-12-29/content.json"
+  "content_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/de2ede6c86ba529494a8ede2a6b49be8cf509d19/previews/2026-12-29/content.json"
 }
