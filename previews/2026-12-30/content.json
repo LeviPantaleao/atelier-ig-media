@@ -108,7 +108,8 @@
         "accent_line": "Encontre sua armação ideal",
         "body": "Passe no Centro de Nilópolis e receba atendimento consultivo para o seu rosto.",
         "cta": "FALE CONOSCO • (21) 2693-1100",
-        "image_query": "afternoon natural light shining through modern optical shop window display"
+        "image_query": "afternoon natural light shining through modern optical shop window display",
+        "asset_name": "armacoes_01.jpg"
       },
       {
         "slot": "evening",
