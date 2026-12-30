@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updated_at": "2026-12-30T18:12:24.336335-03:00",
+  "updated_at": "2026-12-30T19:13:54.089413-03:00",
   "topic": "Novidades de armações no Centro de Nilópolis e como testar o caimento perfeito na ponte nasal",
   "pillar": "Curadoria & Vitrine Local",
   "holiday": null,
@@ -22,12 +22,19 @@
       "asset_name": "armacoes_01.jpg"
     }
   },
-  "reel": {},
+  "reel": {
+    "video_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/e4b6329d26a033d994d3476208d0c32a3d247ae6/previews/2026-12-30/reel/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/49d82fd1a2425460afc7253f324486db22334d47/previews/2026-12-30/reel/cover.jpg",
+    "duration_sec": 16.71,
+    "codec_mode": "ffmpeg_h264",
+    "tts_engine": "edge_tts:pt-BR-ThalitaMultilingualNeural"
+  },
   "published": {
     "story_ids": [
       "18113250554625902"
     ],
-    "last_published_at": "2026-12-30T18:12:26.445817-03:00"
+    "last_published_at": "2026-12-30T19:14:00.365201-03:00",
+    "reel_id": "17965862124265270"
   },
-  "content_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/6991042e3a568f2752651a163af315b24073f3fd/previews/2026-12-30/content.json"
+  "content_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/98b177b1680cf31e5d0595c80f94f9df7d4358ed/previews/2026-12-30/content.json"
 }
