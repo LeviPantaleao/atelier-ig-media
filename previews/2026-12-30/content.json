@@ -1,0 +1,126 @@
+{
+  "pillar": "Curadoria & Vitrine Local",
+  "topic": "Novidades de armações no Centro de Nilópolis e como testar o caimento perfeito na ponte nasal",
+  "carousel": {
+    "slides": [
+      {
+        "headline": "Armação nova no rosto",
+        "accent_line": "O caimento perfeito na ponte nasal",
+        "body": "Descubra como escolher o óculos ideal para o seu formato de rosto.",
+        "takeaway": "Dicas essenciais",
+        "image_query": "woman trying stylish glasses in front of mirror modern optical shop interior"
+      },
+      {
+        "headline": "1. Atenção na ponte",
+        "accent_line": "O apoio ideal",
+        "body": "A ponte do óculos deve apoiar de forma suave e firme no seu nariz, sem escorregar o tempo todo.",
+        "takeaway": "Sem escorregar",
+        "image_query": "close up of woman nose bridge fitting glasses perfectly warm soft lighting"
+      },
+      {
+        "headline": "2. Altura das sobrancelhas",
+        "accent_line": "Harmonia no olhar",
+        "body": "O ideal é que a parte superior da armação acompanhe a linha natural das suas sobrancelhas.",
+        "takeaway": "Alinhamento perfeito",
+        "image_query": "woman smiling checking eyebrow alignment with new optical frames mirror reflection"
+      },
+      {
+        "headline": "3. Tamanho proporcional",
+        "accent_line": "Largura correta",
+        "body": "As extremidades da armação devem ficar alinhadas com as laterais do seu rosto, evitando apertar as têmporas.",
+        "takeaway": "Proporção certa",
+        "image_query": "happy customer trying wide selection of trendy eyeglasses on wooden display table"
+      },
+      {
+        "headline": "4. Conforto nas orelhas",
+        "accent_line": "Apoio sem pressão",
+        "body": "As hastes devem encaixar suavemente nas orelhas, sem machucar ou causar qualquer tipo de pressão incômoda.",
+        "takeaway": "Leveza total",
+        "image_query": "side profile of woman wearing comfortable stylish glasses cozy indoor lighting"
+      },
+      {
+        "headline": "Visite o Atelier de Óculos",
+        "accent_line": "Venha provar novidades hoje",
+        "body": "Estamos no Centro de Nilópolis com atendimento consultivo. Fale pelo WhatsApp (21) 2693-1100.",
+        "takeaway": "Esperamos você",
+        "image_query": "modern optical store storefront rua pedro alvares cabral nilopolis welcoming entrance"
+      }
+    ],
+    "caption": "Procurando novidades em armações e quer saber como escolher o óculos perfeito para o seu rosto? No Atelier de Óculos, localizado no Centro de Nilópolis, nossa equipe faz uma consultoria de visagismo óptico para garantir o caimento ideal na ponte nasal e muito conforto no dia a dia. Venha nos fazer uma visita na Rua Pedro Álvares Cabral, 141, ou mande uma mensagem pelo WhatsApp (21) 2693-1100 para tirar dúvidas e conhecer nossa curadoria de estilo! #AtelierDeOculos #Nilopolis #OculosDeGrau #VisagismoOptico #CentroDeNilopolis #CuradoriaDeEstilo"
+  },
+  "reel": {
+    "cover_headline": "Como saber se o óculos",
+    "cover_accent": "ficou bom no seu nariz?",
+    "cover_expression": "surprised",
+    "beats": [
+      {
+        "narration": "Vai escolher armação nova e tem dúvidas?",
+        "expression": "curious",
+        "emphasis_words": [
+          "dúvidas"
+        ]
+      },
+      {
+        "narration": "O segredo começa na ponte nasal!",
+        "expression": "happy",
+        "emphasis_words": [
+          "ponte nasal"
+        ]
+      },
+      {
+        "narration": "Ela precisa apoiar perfeitamente sem escorregar.",
+        "expression": "normal",
+        "emphasis_words": [
+          "sem escorregar"
+        ]
+      },
+      {
+        "narration": "Assim você garante conforto o dia inteiro.",
+        "expression": "excited",
+        "emphasis_words": [
+          "conforto"
+        ]
+      },
+      {
+        "narration": "Venha provar as novidades no Atelier de Óculos!",
+        "expression": "happy",
+        "emphasis_words": [
+          "Atelier de Óculos"
+        ]
+      }
+    ],
+    "caption": "O caimento do óculos faz toda a diferença no seu conforto e visual. Venha experimentar as novidades no Centro de Nilópolis ou fale com a nossa assistente virtual pelo WhatsApp (21) 2693-1100! Estamos na Rua Pedro Álvares Cabral, 141. #AtelierDeOculos #Nilopolis #Armacoes #DicasDeOculos #OculosDeSol"
+  },
+  "story": {
+    "frames": [
+      {
+        "slot": "morning",
+        "headline": "Bom dia, Nilópolis!",
+        "accent_line": "Portas abertas no Atelier de Óculos",
+        "body": "Venha começar o dia conhecendo nossas novidades em armações selecionadas.",
+        "cta": "WHATSAPP • (21) 2693-1100",
+        "image_query": "bright morning optical store interior ready for customers welcoming atmosphere",
+        "asset_name": "armacoes_01.jpg"
+      },
+      {
+        "slot": "afternoon",
+        "headline": "Tarde de consultoria",
+        "accent_line": "Encontre sua armação ideal",
+        "body": "Passe no Centro de Nilópolis e receba atendimento consultivo para o seu rosto.",
+        "cta": "FALE CONOSCO • (21) 2693-1100",
+        "image_query": "afternoon natural light shining through modern optical shop window display"
+      },
+      {
+        "slot": "evening",
+        "headline": "Encerrando por hoje",
+        "accent_line": "Atendimento retoma amanhã cedo",
+        "body": "Deixe sua mensagem no WhatsApp e agende seu horário para amanhã.",
+        "cta": "WHATSAPP • (21) 2693-1100",
+        "image_query": "calm evening view of storefront lights reflecting softly on street pavement"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "holiday": null,
+  "source": "gemini:gemini-3.5-flash-lite"
+}
