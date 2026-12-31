@@ -1,0 +1,131 @@
+{
+  "pillar": "Especial Ano Novo",
+  "topic": "Novo ano, novo olhar: 3 sinais simples de que vale começar o ano renovando os óculos.",
+  "carousel": {
+    "slides": [
+      {
+        "headline": "Novo ano, novo olhar",
+        "accent_line": "Comece 2027 enxergando melhor",
+        "body": "Confira 3 sinais de que seus óculos precisam de renovação.",
+        "takeaway": "Renove seu visual",
+        "image_query": "new year celebration glasses stylish flatlay"
+      },
+      {
+        "headline": "1. Lentes com riscos",
+        "accent_line": "Visão embaçada",
+        "body": "Risquinhos na lente atrapalham a nitidez e forçam a sua visão sem você perceber.",
+        "takeaway": "Troque suas lentes",
+        "image_query": "eyeglasses with scratched lenses close up"
+      },
+      {
+        "headline": "2. Dor de cabeça frequente",
+        "accent_line": "Sinal de alerta",
+        "body": "Sentir cansaço visual ou dor ao final do dia indica que o grau pode ter mudado.",
+        "takeaway": "Atualize seu exame",
+        "image_query": "person touching forehead with hand headache"
+      },
+      {
+        "headline": "3. Armação frouxa",
+        "accent_line": "Falta de ajuste",
+        "body": "Se os óculos vivem escorregando ou entortados, o conforto e o alinhamento óptico vão embora.",
+        "takeaway": "Ajuste ou troque",
+        "image_query": "stylish person adjusting glasses frame"
+      },
+      {
+        "headline": "Comece bem o ano",
+        "accent_line": "Seu bem-estar em primeiro lugar",
+        "body": "Um novo ciclo merece lentes limpas, grau atualizado e muito estilo para todos os seus dias.",
+        "takeaway": "Cuide da sua visão",
+        "image_query": "happy person smiling wearing modern optical frames"
+      },
+      {
+        "headline": "Visite o Atelier de Óculos",
+        "accent_line": "Estamos em Nilópolis",
+        "body": "Venha tomar um café conosco na Rua Pedro Álvares Cabral, 141, Centro. Ou fale no WhatsApp (21) 2693-1100!",
+        "takeaway": "Chame no WhatsApp",
+        "image_query": "modern optical store interior warm lighting"
+      }
+    ],
+    "caption": "Novo ano, novo olhar! 🌟 Que tal começar 2027 enxergando seus sonhos com muito mais nitidez, conforto e estilo? No carrossel acima, separamos 3 sinais simples de que vale a pena renovar os seus óculos neste recomeço.\n\nAgradecemos a todos os nossos clientes e amigos de Nilópolis pela confiança ao longo de mais um ano incrível! Estamos prontos para cuidar da sua visão com atendimento consultivo e humanizado.\n\nVenha nos visitar no Centro de Nilópolis ou mande sua receita para nossa assistente virtual Loira pelo WhatsApp (21) 2693-1100.\n\n📍 Rua Pedro Álvares Cabral, 141 — Centro, Nilópolis - RJ\n\n#AtelierDeOculos #AnoNovo2027 #NovoOlhar #OticaNilopolis #CentroDeNilopolis #SaudeVisual #EstiloEVisao"
+  },
+  "reel": {
+    "cover_headline": "Feliz Ano Novo!",
+    "cover_accent": "Um novo olhar para 2027",
+    "cover_expression": "excited",
+    "beats": [
+      {
+        "narration": "Feliz Ano Novo para você e sua família!",
+        "expression": "excited",
+        "emphasis_words": [
+          "Feliz",
+          "Ano Novo"
+        ]
+      },
+      {
+        "narration": "Que tal começar o ano com um novo olhar?",
+        "expression": "happy",
+        "emphasis_words": [
+          "novo",
+          "olhar"
+        ]
+      },
+      {
+        "narration": "Enxergue seus maiores sonhos com nitidez e estilo.",
+        "expression": "normal",
+        "emphasis_words": [
+          "nitidez",
+          "estilo"
+        ]
+      },
+      {
+        "narration": "Obrigado por confiar na gente ao longo deste ano.",
+        "expression": "happy",
+        "emphasis_words": [
+          "Obrigado",
+          "confiar"
+        ]
+      },
+      {
+        "narration": "Venha nos visitar no Centro de Nilópolis!",
+        "expression": "excited",
+        "emphasis_words": [
+          "Centro",
+          "Nilópolis"
+        ]
+      }
+    ],
+    "caption": "Feliz Ano Novo! ✨ Desejamos que 2027 venha repleto de clareza, conquistas e muito estilo. Obrigado por fazer parte da nossa história em Nilópolis! \n\n📍 Rua Pedro Álvares Cabral, 141 — Centro, Nilópolis - RJ\n📞 WhatsApp: (21) 2693-1100\n\n#AtelierDeOculos #AnoNovo #Nilopolis #Visao"
+  },
+  "story": {
+    "frames": [
+      {
+        "slot": "morning",
+        "headline": "Feliz Ano Novo!",
+        "accent_line": "Comece 2027 com óculos novos",
+        "body": "Estamos abertos no Centro de Nilópolis esperando por você.",
+        "cta": "WHATSAPP • (21) 2693-1100",
+        "image_query": "bright morning optical store welcome",
+        "asset_name": "01_capa_oculos.jpg"
+      },
+      {
+        "slot": "afternoon",
+        "headline": "Renove seu visual",
+        "accent_line": "Atendimento humanizado",
+        "body": "Consulte nosso pré-orçamento online imediato com a Loira.",
+        "cta": "FALE CONOSCO • (21) 2693-1100",
+        "image_query": "afternoon optical consultation friendly"
+      },
+      {
+        "slot": "evening",
+        "headline": "Até amanhã!",
+        "accent_line": "Deixe sua mensagem",
+        "body": "Planejando seus óculos para o novo ano? Fale conosco agora.",
+        "cta": "WHATSAPP • (21) 2693-1100",
+        "image_query": "calm warm evening store storefront"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "holiday": "ano_novo",
+  "source": "gemini:gemini-3.5-flash-lite"
+}
