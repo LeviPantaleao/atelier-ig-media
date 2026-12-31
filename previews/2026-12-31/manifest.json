@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-31",
+  "updated_at": "2026-12-31T09:43:04.035694-03:00",
+  "topic": "Novo ano, novo olhar: 3 sinais simples de que vale começar o ano renovando os óculos.",
+  "pillar": "Especial Ano Novo",
+  "holiday": "ano_novo",
+  "carousel": [],
+  "stories": {
+    "morning": {
+      "name": "story_morning.jpg",
+      "url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/a9f243a395f018b7cc6d1b6ac35d637b55a2c030/previews/2026-12-31/stories/story_morning.jpg",
+      "asset_name": "01_capa_oculos.jpg"
+    }
+  },
+  "reel": {},
+  "published": {
+    "story_ids": [
+      "17957851047357835"
+    ],
+    "last_published_at": "2026-12-31T09:43:06.611539-03:00"
+  },
+  "content_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/927f9a37e0d6c7845368fa09d05003b45f757e4d/previews/2026-12-31/content.json"
+}
