@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2026-12-31T18:12:17.304949-03:00",
+  "updated_at": "2026-12-31T19:14:06.524973-03:00",
   "topic": "Novo ano, novo olhar: 3 sinais simples de que vale começar o ano renovando os óculos.",
   "pillar": "Especial Ano Novo",
   "holiday": "ano_novo",
@@ -53,13 +53,20 @@
       "asset_name": "01_capa_oculos.jpg"
     }
   },
-  "reel": {},
+  "reel": {
+    "video_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/59c833c2fefedfa08fb0f89b6ccc06e5a1334495/previews/2026-12-31/reel/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/c7dee0b074465019d9f33604ad7caaf1a92ad74c/previews/2026-12-31/reel/cover.jpg",
+    "duration_sec": 16.71,
+    "codec_mode": "ffmpeg_h264",
+    "tts_engine": "edge_tts:pt-BR-ThalitaMultilingualNeural"
+  },
   "published": {
     "story_ids": [
       "18141571510854034"
     ],
-    "last_published_at": "2026-12-31T18:12:20.132707-03:00",
-    "carousel_id": "18107418341417256"
+    "last_published_at": "2026-12-31T19:14:11.372073-03:00",
+    "carousel_id": "18107418341417256",
+    "reel_id": "18135673835490271"
   },
-  "content_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/508dcd7ac3367c7e8423be9967a69aa754145f08/previews/2026-12-31/content.json"
+  "content_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/407c6bcbe5965e6fcfcd1eb8ad8e6d730d5f4010/previews/2026-12-31/content.json"
 }
