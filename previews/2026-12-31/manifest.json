@@ -1,10 +1,41 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2026-12-31T09:43:04.035694-03:00",
+  "updated_at": "2026-12-31T12:13:22.730662-03:00",
   "topic": "Novo ano, novo olhar: 3 sinais simples de que vale começar o ano renovando os óculos.",
   "pillar": "Especial Ano Novo",
   "holiday": "ano_novo",
-  "carousel": [],
+  "carousel": [
+    {
+      "name": "slide_01.jpg",
+      "url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/3c2c431ebace0e1c90c3dcd79c5b98ac6e5fa0b7/previews/2026-12-31/carousel/slide_01.jpg",
+      "asset_name": "cliente_02.jpg"
+    },
+    {
+      "name": "slide_02.jpg",
+      "url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/b2e028746b3e982009d3b186df05eb24ffab801f/previews/2026-12-31/carousel/slide_02.jpg",
+      "asset_name": "lentes_01.jpg"
+    },
+    {
+      "name": "slide_03.jpg",
+      "url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/251c781876008180909f744adc643e3305ba0605/previews/2026-12-31/carousel/slide_03.jpg",
+      "asset_name": "telas_02.jpg"
+    },
+    {
+      "name": "slide_04.jpg",
+      "url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/1fc967d819d592ea5f4df81924095755f034f8f1/previews/2026-12-31/carousel/slide_04.jpg",
+      "asset_name": "armacoes_01.jpg"
+    },
+    {
+      "name": "slide_05.jpg",
+      "url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/f0b0c48e3daab00169003c2c93b271f0231cc8ed/previews/2026-12-31/carousel/slide_05.jpg",
+      "asset_name": "04_lentes_detalhe.jpg"
+    },
+    {
+      "name": "slide_06.jpg",
+      "url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/62ab132389afc796426deb0727df59d32fcc7f34/previews/2026-12-31/carousel/slide_06.jpg",
+      "asset_name": "01_capa_oculos.jpg"
+    }
+  ],
   "stories": {
     "morning": {
       "name": "story_morning.jpg",
@@ -17,7 +48,8 @@
     "story_ids": [
       "17957851047357835"
     ],
-    "last_published_at": "2026-12-31T09:43:06.611539-03:00"
+    "last_published_at": "2026-12-31T12:13:32.554269-03:00",
+    "carousel_id": "18107418341417256"
   },
-  "content_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/927f9a37e0d6c7845368fa09d05003b45f757e4d/previews/2026-12-31/content.json"
+  "content_url": "https://raw.githubusercontent.com/LeviPantaleao/atelier-ig-media/96c19633e8a86fced362a8925dca982863995174/previews/2026-12-31/content.json"
 }
