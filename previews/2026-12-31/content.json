@@ -119,7 +119,8 @@
         "accent_line": "Atendimento humanizado",
         "body": "Consulte nosso pré-orçamento online imediato com a Loira.",
         "cta": "FALE CONOSCO • (21) 2693-1100",
-        "image_query": "afternoon optical consultation friendly"
+        "image_query": "afternoon optical consultation friendly",
+        "asset_name": "03_rosto_sobrancelha.jpg"
       },
       {
         "slot": "evening",
