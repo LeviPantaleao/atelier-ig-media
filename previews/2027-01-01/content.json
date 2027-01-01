@@ -109,7 +109,8 @@
         "accent_line": "Renove seus óculos hoje",
         "body": "Envie sua receita e confira nossas armações.",
         "cta": "FALE CONOSCO • (21) 2693-1100",
-        "image_query": "afternoon stylish eyewear display collection"
+        "image_query": "afternoon stylish eyewear display collection",
+        "asset_name": "02_cansaco_dor.jpg"
       },
       {
         "slot": "evening",
