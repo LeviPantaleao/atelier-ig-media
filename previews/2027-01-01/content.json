@@ -1,0 +1,127 @@
+{
+  "pillar": "Especial Ano Novo",
+  "topic": "Novo ano, novo olhar: 3 sinais simples de que vale começar o ano renovando os óculos.",
+  "carousel": {
+    "slides": [
+      {
+        "headline": "Novo ano, novo olhar",
+        "accent_line": "Comece 2027 com clareza",
+        "body": "Descubra sinais simples de que seus óculos precisam de renovação.",
+        "takeaway": "Renove sua visão",
+        "image_query": "happy new year celebration glasses festive"
+      },
+      {
+        "headline": "Dificuldade para ler",
+        "body": "Se você precisa afastar o celular ou livro para enxergar as letras, vale conferir o grau.",
+        "takeaway": "Ateste seu foco",
+        "image_query": "person reading smartphone holding far"
+      },
+      {
+        "headline": "Cansaço visual frequente",
+        "body": "Sentir dor de cabeça ou vista pesada no final do dia indica que suas lentes atuais podem estar vencidas.",
+        "takeaway": "Alivie o cansaço",
+        "image_query": "person touching forehead tired eyes"
+      },
+      {
+        "headline": "Lentes arranhadas",
+        "body": "Riscos na visão atrapalham a nitidez e forçam os olhos sem você perceber ao longo do dia.",
+        "takeaway": "Elimine os riscos",
+        "image_query": "close up scratched eyeglasses lenses"
+      },
+      {
+        "headline": "Estilo desatualizado",
+        "body": "Começar o ano com uma armação nova que combina com sua nova fase traz mais confiança e autoestima.",
+        "takeaway": "Atualize seu visual",
+        "image_query": "stylish person trying new glasses frames"
+      },
+      {
+        "headline": "Visite o Atelier de Óculos",
+        "accent_line": "Estamos no Centro de Nilópolis",
+        "body": "Envie sua receita no WhatsApp (21) 2693-1100 ou venha nos visitar na Rua Pedro Álvares Cabral, 141.",
+        "takeaway": "Fale conosco hoje",
+        "image_query": "modern optical store interior welcoming"
+      }
+    ],
+    "caption": "Feliz Ano Novo! Que 2027 venha cheio de clareza, estilo e novas conquistas para você. Se percebeu que sua visão precisa de um cuidado especial neste novo ciclo, conte com o Atelier de Óculos. Estamos prontos para te atender com carinho e consultoria especializada no Centro de Nilópolis, RJ. Envie uma foto da sua receita no WhatsApp (21) 2693-1100 e faça um pré-orçamento imediato. \n\nAtelier de Óculos: desde 2019 cuidando do seu olhar!\n\n#AtelierDeOculos #AnoNovo #Nilopolis #OculosDeGrau #VisagismoOptico #CentroDeNilopolis #SaudeVisual"
+  },
+  "reel": {
+    "cover_headline": "Feliz Ano Novo!",
+    "cover_accent": "Comece com um novo olhar",
+    "cover_expression": "excited",
+    "beats": [
+      {
+        "narration": "Feliz Ano Novo, Nilópolis!",
+        "expression": "excited",
+        "emphasis_words": [
+          "Feliz",
+          "Ano"
+        ]
+      },
+      {
+        "narration": "Pronta para enxergar seus sonhos com mais nitidez?",
+        "expression": "happy",
+        "emphasis_words": [
+          "sonhos",
+          "nitidez"
+        ]
+      },
+      {
+        "narration": "Comece 2027 renovando seus óculos e seu estilo.",
+        "expression": "excited",
+        "emphasis_words": [
+          "2027",
+          "estilo"
+        ]
+      },
+      {
+        "narration": "Obrigada por confiar no Atelier de Óculos este ano.",
+        "expression": "happy",
+        "emphasis_words": [
+          "confiar",
+          "Atelier"
+        ]
+      },
+      {
+        "narration": "Venha nos visitar no Centro ou chame no WhatsApp!",
+        "expression": "excited",
+        "emphasis_words": [
+          "Centro",
+          "WhatsApp"
+        ]
+      }
+    ],
+    "caption": "Feliz Ano Novo! Que este novo ciclo traga muita clareza, conquistas e estilo para o seu dia a dia. Agradecemos a todos os clientes de Nilópolis pela confiança em nossa curadoria e atendimento. Venha nos visitar na Rua Pedro Álvares Cabral, 141, Centro, ou mande uma mensagem no WhatsApp (21) 2693-1100. \n\n#AtelierDeOculos #AnoNovo2027 #Nilopolis #OculosDeSol #OculosDeGrau"
+  },
+  "story": {
+    "frames": [
+      {
+        "slot": "morning",
+        "headline": "Feliz Ano Novo!",
+        "accent_line": "Atelier de Óculos aberto para você",
+        "body": "Que o seu 2027 comece com clareza total.",
+        "cta": "WHATSAPP • (21) 2693-1100",
+        "image_query": "bright morning new year celebration optical store",
+        "asset_name": "visagismo_04.jpg"
+      },
+      {
+        "slot": "afternoon",
+        "headline": "Novo ano, novo visual",
+        "accent_line": "Renove seus óculos hoje",
+        "body": "Envie sua receita e confira nossas armações.",
+        "cta": "FALE CONOSCO • (21) 2693-1100",
+        "image_query": "afternoon stylish eyewear display collection"
+      },
+      {
+        "slot": "evening",
+        "headline": "Fim do expediente",
+        "accent_line": "Deixe sua mensagem para amanhã",
+        "body": "Respondemos bem cedinho no próximo atendimento.",
+        "cta": "WHATSAPP • (21) 2693-1100",
+        "image_query": "calm evening store front lights cozy"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "holiday": "ano_novo",
+  "source": "gemini:gemini-3.5-flash-lite"
+}
