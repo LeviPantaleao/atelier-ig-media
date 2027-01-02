@@ -1,0 +1,128 @@
+{
+  "pillar": "Convite Presencial em Nilópolis",
+  "topic": "Atendimento consultivo no Centro de Nilópolis e pré-orçamento online",
+  "carousel": {
+    "slides": [
+      {
+        "headline": "Óculos Perfeito Sem Sair de Casa?",
+        "accent_line": "Comece online e finalize em Nilópolis",
+        "body": "Descubra como unir a agilidade do WhatsApp com nossa consultoria presencial.",
+        "takeaway": "Praticidade e atendimento humanizado para você.",
+        "image_query": "modern optical boutique storefront interior with warm lighting"
+      },
+      {
+        "headline": "Envie sua receita no WhatsApp",
+        "accent_line": "Orçamento rápido",
+        "body": "Nossa assistente Loira analisa sua receita e envia opções de lentes ideais direto no seu celular com agilidade.",
+        "takeaway": "Pré-orçamento rápido e sem complicação no WhatsApp.",
+        "image_query": "person holding smartphone showing messaging chat in cozy living room"
+      },
+      {
+        "headline": "Consultoria de estilo em Nilópolis",
+        "accent_line": "Visagismo óptico",
+        "body": "Venha experimentar armações que combinam com seu formato de rosto e estilo de vida em nosso espaço acolhedor.",
+        "takeaway": "Visagismo prático para valorizar sua melhor expressão.",
+        "image_query": "friendly optical stylist helping customer try on stylish eyeglasses"
+      },
+      {
+        "headline": "Medição e ajuste personalizado",
+        "accent_line": "Precisão e conforto",
+        "body": "Tiramos medidas precisas para garantir nitidez total nas suas lentes novas e máximo conforto ao longo do dia.",
+        "takeaway": "Adaptação garantida com acompanhamento técnico cuidadoso.",
+        "image_query": "close up optician measuring eye pupil distance with precision tool"
+      },
+      {
+        "headline": "Facilidade do início ao fim",
+        "accent_line": "Menos tempo, mais cuidado",
+        "body": "Você economiza tempo cotando online e aproveita um atendimento humano e especializado bem no Centro de Nilópolis.",
+        "takeaway": "Tecnologia e carinho em um só lugar.",
+        "image_query": "customer smiling happily wearing new trendy eyeglasses in optical store"
+      },
+      {
+        "headline": "Visite o Atelier de Óculos",
+        "accent_line": "Rua Pedro Álvares Cabral, 141",
+        "body": "Chame no WhatsApp (21) 2693-1100 para adiantar seu orçamento ou venha tomar um café conosco no Centro de Nilópolis.",
+        "takeaway": "Esperamos por você neste sábado!",
+        "image_query": "welcoming cozy optical store entrance with smiling opticians"
+      }
+    ],
+    "caption": "Quer renovar os óculos com praticidade e segurança? No Atelier de Óculos você une o melhor dos dois mundos!\n\n1️⃣ Envie a foto da sua receita no WhatsApp (21) 2693-1100 e receba um pré-orçamento imediato com a nossa assistente virtual Loira.\n2️⃣ Venha ao nosso espaço físico para uma consultoria de visagismo sob medida e ajustes anatômicos perfeitos.\n\n📍 Esperamos por você: Rua Pedro Álvares Cabral, 141 — Centro, Nilópolis - RJ.\n\n#Nilopolis #NilopolisRJ #OticaNilopolis #AtelierDeOculos #VisagismoOptico #OculosDeGrau #CentroNilopolis #BaixadaFluminense"
+  },
+  "reel": {
+    "cover_headline": "Como escolher óculos novos",
+    "cover_accent": "sem perder tempo?",
+    "cover_expression": "excited",
+    "beats": [
+      {
+        "narration": "Quer trocar de óculos sem complicação hoje?",
+        "expression": "excited",
+        "emphasis_words": [
+          "sem complicação"
+        ]
+      },
+      {
+        "narration": "Muita gente perde horas sem saber qual lente escolher.",
+        "expression": "confused",
+        "emphasis_words": [
+          "perde horas"
+        ]
+      },
+      {
+        "narration": "Mande a foto da receita no nosso WhatsApp agora!",
+        "expression": "happy",
+        "emphasis_words": [
+          "receita",
+          "WhatsApp"
+        ]
+      },
+      {
+        "narration": "A Loira calcula seu pré-orçamento com opções perfeitas.",
+        "expression": "surprised",
+        "emphasis_words": [
+          "pré-orçamento",
+          "perfeitas"
+        ]
+      },
+      {
+        "narration": "Depois venha provar tudo aqui no Centro de Nilópolis!",
+        "expression": "excited",
+        "emphasis_words": [
+          "Centro de Nilópolis"
+        ]
+      }
+    ],
+    "caption": "Facilidade online e atendimento acolhedor pertinho de você! Envie sua receita pelo WhatsApp (21) 2693-1100 e venha nos visitar na Rua Pedro Álvares Cabral, 141 — Centro de Nilópolis. 👓✨\n\n#OticaNilopolis #Nilopolis #AtelierDeOculos #OculosNilopolis #BaixadaFluminense"
+  },
+  "story": {
+    "frames": [
+      {
+        "slot": "morning",
+        "headline": "Sábado no Atelier de Óculos!",
+        "accent_line": "Centro de Nilópolis aberto",
+        "body": "Comece o ano com visão renovada e atendimento acolhedor.",
+        "cta": "WHATSAPP • (21) 2693-1100",
+        "image_query": "bright modern optical store interior early morning sunlight",
+        "asset_name": "__SCENARIO__"
+      },
+      {
+        "slot": "afternoon",
+        "headline": "Passeio pelo Centro hoje?",
+        "accent_line": "Venha tomar um café",
+        "body": "Traga sua receita para um teste de armações exclusivo.",
+        "cta": "FALE CONOSCO • (21) 2693-1100",
+        "image_query": "stylish eyeglasses frames displayed on clean wooden shelves afternoon"
+      },
+      {
+        "slot": "evening",
+        "headline": "Expediente encerrado por hoje!",
+        "accent_line": "Atendimento online continua",
+        "body": "Envie sua receita no WhatsApp que responderemos rapidinho.",
+        "cta": "WHATSAPP • (21) 2693-1100",
+        "image_query": "warm evening street view of cozy boutique storefront glowing lights"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "holiday": null,
+  "source": "gemini:gemini-3.5-flash-lite"
+}
